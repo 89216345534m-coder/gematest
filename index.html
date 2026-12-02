@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ГемаТест — Медицинская лаборатория и анализатор показателей крови</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Верхняя информационная панель с контактами -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span>📍 г. Санкт-Петербург, Невский пр., д. 85</span>
+        <span>🕒 Ежедневно: 07:00 – 21:00</span>
+      </div>
+      <div class="top-bar-right">
+        <a href="tel:88005553535" class="top-phone">📞 8 (800) 555-35-35</a>
+        <span class="top-note">Звонок бесплатный</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Основная шапка лаборатории -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo" data-tab="home">
+        <span class="logo-icon">🩸</span>
+        <div>
+          <h1>ГемаТест</h1>
+          <p class="subtitle">Медицинская лаборатория · Анализатор крови</p>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <button type="button" class="nav-link active" data-tab="home">Главная</button>
+        <button type="button" class="nav-link" data-tab="analyzer">Онлайн-анализатор</button>
+        <button type="button" class="nav-link" data-tab="services">Анализы и цены</button>
+        <button type="button" class="nav-link" data-tab="contacts">Контакты</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ВКЛАДКА 1: ГЛАВНАЯ СТРАНИЦА ЛАБОРАТОРИИ -->
+    <div id="tab-home" class="tab-panel active">
+      <section class="hero-card">
+        <div class="hero-content">
+          <span class="hero-tag">Лицензированная клиническая лаборатория</span>
+          <h2>Точная лабораторная диагностика и онлайн-расшифровка анализов крови</h2>
+          <p>
+            Сдайте анализы в одном из отделений «ГемаТест» в Санкт-Петербурге или проверьте 
+            уже готовые результаты общего и биохимического анализа крови в нашем бесплатном онлайн-сервисе.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-white" data-tab="analyzer">
+              Перейти в онлайн-анализатор
+            </button>
+            <button type="button" class="btn btn-outline-white" data-tab="contacts">
+              Адреса и телефоны
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🔬</div>
+          <h3>Точность 99,8%</h3>
+          <p>Автоматические гематологические анализаторы экспертного класса и многоуровневый контроль качества.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3>Готовность за 1 день</h3>
+          <p>Результаты общего и биохимического анализа крови приходят на почту в день сдачи.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📊</div>
+          <h3>Умный анализатор</h3>
+          <p>Мгновенное сравнение ваших показателей с возрастными и половыми нормами с наглядной шкалой.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🏠</div>
+          <h3>Выезд на дом</h3>
+          <p>Бесплатный выезд медсестры для забора биоматериала по всему городу при заказе от 2 500 ₽.</p>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="section-header-row">
+          <div class="section-header">
+            <h2>Популярные исследования крови</h2>
+          </div>
+          <button type="button" class="btn btn-secondary" data-tab="services">Все услуги →</button>
+        </div>
+        <p class="section-desc">Вы можете сдать эти анализы в клинике или сразу ввести готовые цифры в калькулятор.</p>
+
+        <div class="services-preview-grid">
+          <div class="service-box">
+            <span class="service-code">Код: 01-001 · 1 рабочий день</span>
+            <h3>Общий анализ крови (ОАК + СОЭ)</h3>
+            <p>Оценка уровня гемоглобина, эритроцитов, лейкоцитов, тромбоцитов и скорости оседания эритроцитов.</p>
+            <div class="service-bottom">
+              <span class="price">690 ₽</span>
+              <button type="button" class="btn btn-secondary" data-tab="analyzer">Расшифровать бланк</button>
+            </div>
+          </div>
+
+          <div class="service-box">
+            <span class="service-code">Код: 02-014 · 1 рабочий день</span>
+            <h3>Базовая биохимия крови</h3>
+            <p>Исследование уровня глюкозы и общего холестерина для оценки углеводного и липидного обмена.</p>
+            <div class="service-bottom">
+              <span class="price">850 ₽</span>
+              <button type="button" class="btn btn-secondary" data-tab="analyzer">Расшифровать бланк</button>
+            </div>
+          </div>
+
+          <div class="service-box">
+            <span class="service-code">Код: 05-110 · 1 рабочий день</span>
+            <h3>Ежегодный чек-ап «Здоровье»</h3>
+            <p>Комплексное обследование: ОАК, СОЭ, глюкоза, холестерин и консультация врача-терапевта.</p>
+            <div class="service-bottom">
+              <span class="price">1 890 ₽</span>
+              <button type="button" class="btn btn-secondary" data-tab="contacts">Записаться</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Памятка по подготовке к сдаче крови -->
+      <section class="card">
+        <div class="section-header">
+          <h2>Памятка: как подготовиться к сдаче крови</h2>
+        </div>
+        <p class="section-desc">Соблюдение простых правил гарантирует максимальную точность лабораторных показателей.</p>
+        <div class="prep-grid">
+          <div class="prep-item">
+            <span class="prep-step">01</span>
+            <h4>Строго натощак</h4>
+            <p>Не принимайте пищу за 8–12 часов до визита в лабораторию. Утром разрешается пить только чистую негазированную воду.</p>
+          </div>
+          <div class="prep-item">
+            <span class="prep-step">02</span>
+            <h4>Спокойный режим</h4>
+            <p>За 24 часа исключите интенсивные тренировки, посещение бани, жирную пищу и алкоголь.</p>
+          </div>
+          <div class="prep-item">
+            <span class="prep-step">03</span>
+            <h4>Отдых перед процедурой</h4>
+            <p>Придите в отделение за 10–15 минут до сдачи, спокойно посидите и восстановите дыхание перед забором крови.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card contact-strip">
+        <div>
+          <h3>Нужна помощь с записью или подготовкой к сдаче крови?</h3>
+          <p>Позвоните на круглосуточную линию лаборатории «ГемаТест» — специалисты подскажут правила подготовки и ближайшее отделение.</p>
+        </div>
+        <div class="contact-strip-right">
+          <a href="tel:88005553535" class="big-phone">8 (800) 555-35-35</a>
+          <span class="phone-sub">Горячая линия · Бесплатно по России</span>
+        </div>
+      </section>
+    </div>
+    <!-- ВКЛАДКА 2: ОНЛАЙН-АНАЛИЗАТОР КРОВИ -->
+    <div id="tab-analyzer" class="tab-panel hidden">
+      <section class="card info-banner">
+        <h2>Онлайн-анализатор показателей крови</h2>
+        <p>
+          Введите биометрические данные и значения из лабораторного бланка. 
+          Алгоритм сравнит показатели с референсными диапазонами, построит шкалу отклонений и сформирует рекомендации.
+        </p>
+      </section>
+
+      <form id="blood-form">
+        <section class="card">
+          <div class="section-header">
+            <span class="step-badge">Шаг 1</span>
+            <h2>Биометрические данные</h2>
+          </div>
+          <p class="section-desc">Нормы показателей крови зависят от пола и возраста пациента.</p>
+
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="gender">Пол</label>
+              <select id="gender" name="gender" required>
+                <option value="female">Женский</option>
+                <option value="male">Мужской</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="age">Возраст (полных лет)</label>
+              <input type="number" id="age" name="age" min="1" max="120" value="30" required>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="section-header-row">
+            <div class="section-header">
+              <span class="step-badge">Шаг 2</span>
+              <h2>Показатели общего и биохимического анализа</h2>
+            </div>
+            <button type="button" id="fill-demo-btn" class="btn btn-secondary">
+              Заполнить примером
+            </button>
+          </div>
+          <p class="section-desc">Укажите значения из вашего бланка. Несданные показатели можно оставить пустыми.</p>
+
+          <h3 class="sub-group-title">Общий анализ крови (ОАК)</h3>
+          <div class="indicators-grid">
+            <div class="form-group">
+              <label for="hgb">Гемоглобин (HGB) <span class="unit">г/л</span></label>
+              <input type="number" step="0.1" id="hgb" placeholder="Например: 135">
+            </div>
+            <div class="form-group">
+              <label for="rbc">Эритроциты (RBC) <span class="unit">×10¹²/л</span></label>
+              <input type="number" step="0.01" id="rbc" placeholder="Например: 4.5">
+            </div>
+            <div class="form-group">
+              <label for="wbc">Лейкоциты (WBC) <span class="unit">×10⁹/л</span></label>
+              <input type="number" step="0.1" id="wbc" placeholder="Например: 6.8">
+            </div>
+            <div class="form-group">
+              <label for="plt">Тромбоциты (PLT) <span class="unit">×10⁹/л</span></label>
+              <input type="number" step="1" id="plt" placeholder="Например: 250">
+            </div>
+            <div class="form-group">
+              <label for="hct">Гематокрит (HCT) <span class="unit">%</span></label>
+              <input type="number" step="0.1" id="hct" placeholder="Например: 40.5">
+            </div>
+            <div class="form-group">
+              <label for="esr">СОЭ (ESR) <span class="unit">мм/ч</span></label>
+              <input type="number" step="1" id="esr" placeholder="Например: 10">
+            </div>
+          </div>
+
+          <h3 class="sub-group-title" style="margin-top: 20px;">Биохимический анализ крови</h3>
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="glu">Глюкоза (GLU) <span class="unit">ммоль/л</span></label>
+              <input type="number" step="0.1" id="glu" placeholder="Например: 5.1">
+            </div>
+            <div class="form-group">
+              <label for="chol">Холестерин общий (CHOL) <span class="unit">ммоль/л</span></label>
+              <input type="number" step="0.1" id="chol" placeholder="Например: 4.8">
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Рассчитать и сформировать отчёт</button>
+            <button type="reset" id="reset-btn" class="btn btn-ghost">Очистить форму</button>
+          </div>
+        </section>
+      </form>
+
+      <section id="report-section" class="card hidden">
+                <div class="section-header-row">
+          <div class="section-header">
+            <span class="step-badge">Шаг 3</span>
+            <h2>Отчёт по введённым показателям</h2>
+          </div>
+          <button type="button" id="print-report-btn" class="btn btn-secondary">
+            🖨️ Распечатать отчёт
+          </button>
+        </div>
+
+
+
+        <div id="summary-stats" class="summary-stats"></div>
+        <div id="results-list" class="results-list"></div>
+
+        <div class="recommendations-box">
+          <h3>Сводные рекомендации</h3>
+          <ul id="recommendations-list" class="recommendations-list"></ul>
+        </div>
+
+        <p class="disclaimer">
+          ⚠️ <strong>Важно:</strong> Данный сервис носит исключительно справочно-информационный характер 
+          и не заменяет консультацию квалифицированного врача лаборатории «ГемаТест».
+        </p>
+      </section>
+    </div>
+
+    <!-- ВКЛАДКА 3: АНАЛИЗЫ И ЦЕНЫ -->
+    <div id="tab-services" class="tab-panel hidden">
+      <section class="card">
+        <h2>Каталог лабораторных исследований</h2>
+        <p class="section-desc">Забор биоматериала из вены или пальца оплачивается отдельно — 200 ₽.</p>
+
+        <table class="price-table">
+          <thead>
+            <tr>
+              <th>Код</th>
+              <th>Наименование исследования</th>
+              <th>Срок</th>
+              <th>Цена</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>01-001</td>
+              <td>Общий анализ крови (ОАК) с лейкоцитарной формулой и СОЭ</td>
+              <td>1 день</td>
+              <td><strong>690 ₽</strong></td>
+            </tr>
+            <tr>
+              <td>02-005</td>
+              <td>Глюкоза в венозной крови (натощак)</td>
+              <td>1 день</td>
+              <td><strong>390 ₽</strong></td>
+            </tr>
+            <tr>
+              <td>02-010</td>
+              <td>Холестерин общий</td>
+              <td>1 день</td>
+              <td><strong>460 ₽</strong></td>
+            </tr>
+            <tr>
+              <td>03-018</td>
+              <td>Ферритин и сывороточное железо (диагностика анемии)</td>
+              <td>1 день</td>
+              <td><strong>1 150 ₽</strong></td>
+            </tr>
+            <tr>
+              <td>05-110</td>
+              <td>Комплекс «Ежегодный чек-ап» (ОАК + Биохимия)</td>
+              <td>1 день</td>
+              <td><strong>1 890 ₽</strong></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="form-actions">
+          <button type="button" class="btn btn-primary" data-tab="contacts">Записаться на сдачу анализов</button>
+          <button type="button" class="btn btn-secondary" data-tab="analyzer">Перейти в онлайн-анализатор</button>
+        </div>
+      </section>
+    </div>
+
+    <!-- ВКЛАДКА 4: КОНТАКТЫ И ОТДЕЛЕНИЯ -->
+    <div id="tab-contacts" class="tab-panel hidden">
+      <section class="card">
+        <h2>Отделения лаборатории «ГемаТест» в Санкт-Петербурге</h2>
+        <p class="section-desc">Приём анализов без предварительной записи. Приходите натощак с 07:00 до 12:00.</p>
+
+        <div class="grid-2">
+          <div class="branch-card">
+            <h3>🏥 Центральное отделение (м. Площадь Восстания)</h3>
+            <p><strong>Адрес:</strong> г. Санкт-Петербург, Невский проспект, д. 85</p>
+            <p><strong>Телефон:</strong> <a href="tel:+78123001010">+7 (812) 300-10-10</a></p>
+            <p><strong>Режим работы:</strong> Пн–Вс: 07:00 – 21:00</p>
+          </div>
+          <div class="branch-card">
+            <h3>🏥 Отделение на Петроградской (м. Петроградская)</h3>
+            <p><strong>Адрес:</strong> г. Санкт-Петербург, Большой пр. П.С., д. 48</p>
+            <p><strong>Телефон:</strong> <a href="tel:+78123002020">+7 (812) 300-20-20</a></p>
+            <p><strong>Режим работы:</strong> Пн–Сб: 07:30 – 20:00, Вс: 08:00 – 18:00</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h3>Обратная связь и запись на приём</h3>
+        <p class="section-desc">Оставьте номер телефона, и администратор перезвонит в течение 5 минут.</p>
+        <form id="callback-form" class="grid-2">
+          <div class="form-group">
+            <label for="client-name">Ваше имя</label>
+            <input type="text" id="client-name" placeholder="Например: Анна" required>
+          </div>
+          <div class="form-group">
+            <label for="client-phone">Контактный телефон</label>
+            <input type="tel" id="client-phone" placeholder="+7 (999) 123-45-67" required>
+          </div>
+          <div class="form-actions" style="margin-top: 8px;">
+            <button type="submit" class="btn btn-primary">Заказать обратный звонок</button>
+          </div>
+        </form>
+        <p id="callback-success" class="callback-msg hidden">✅ Заявка принята! Администратор лаборатории «ГемаТест» скоро свяжется с вами.</p>
+      </section>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">🩸 ГемаТест</div>
+        <p>Медицинская лаборатория и информационный анализатор показателей крови.</p>
+        <p class="license">Лицензия на медицинскую деятельность № Л041-01148-78/00345120</p>
+      </div>
+      <div>
+        <h4>Разделы сайта</h4>
+        <ul class="footer-links">
+          <li><a href="#" data-tab="home">Главная страница</a></li>
+          <li><a href="#" data-tab="analyzer">Онлайн-анализатор крови</a></li>
+          <li><a href="#" data-tab="services">Анализы и цены</a></li>
+          <li><a href="#" data-tab="contacts">Контакты и адреса</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <p>Единая справочная: <strong>8 (800) 555-35-35</strong></p>
+
+        <p>Отделение СПб: <strong>+7 (812) 300-10-10</strong></p>
+        <p>Почта: <strong>info@gematest-lab.ru</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener("click", function (e) {
+      const btn = e.target.closest("[data-tab]");
+      if (!btn) return;
+      e.preventDefault();
+      const target = btn.getAttribute("data-tab");
+
+      document.querySelectorAll(".tab-panel").forEach(function (panel) {
+        panel.classList.toggle("hidden", panel.id !== "tab-" + target);
+      });
+
+      document.querySelectorAll(".nav-link").forEach(function (link) {
+        link.classList.toggle("active", link.getAttribute("data-tab") === target);
+      });
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
